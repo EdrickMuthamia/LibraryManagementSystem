@@ -1,0 +1,26 @@
+[
+  {
+    "id": "B001",
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "genre": "Computer Science",
+    "year": 2022,
+    "available": true
+  },
+  {
+    "id": "B002",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "genre": "Software Engineering",
+    "year": 2021,
+    "available": true
+  },
+  {
+    "id": "B003",
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "genre": "Programming",
+    "year": 2023,
+    "available": true
+  }
+]
